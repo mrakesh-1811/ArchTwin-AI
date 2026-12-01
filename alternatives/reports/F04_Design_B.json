@@ -1,0 +1,42 @@
+{
+    "floor_id": "F04",
+    "department": "AI & Robotics Laboratory",
+    "strategy_id": "B",
+    "strategy": "Energy Conscious",
+    "gross_area_m2": 660,
+    "occupancy_pct": 85.0,
+    "occupancy_basis": "95th-percentile historical demand",
+    "historical_data_available": true,
+    "space_per_person_assumption": 14,
+    "circulation_pct": 25,
+    "growth_pct": 5,
+    "common_demand": 19,
+    "planned_seats": 18,
+    "planning_score": 82.0,
+    "criterion_scores": {
+        "Capacity": 94.73684210526315,
+        "Circulation": 83.33333333333334,
+        "Compactness": 61.81818181818181,
+        "Flexibility": 72.72727272727273
+    },
+    "optimization": {
+        "occupants": 17,
+        "future_demand": 18,
+        "circulation_area": 165.0,
+        "service_area": 99.0,
+        "available_area": 396.0,
+        "required_area": 252,
+        "allocated_area": 252,
+        "flexible_area": 144.0,
+        "shortfall": 0,
+        "planning_capacity": 28
+    },
+    "recommendations": [
+        "Review peak-hour circulation and available seating.",
+        "Separate robotics equipment zones.",
+        "Verify equipment safety clearances.",
+        "Review dedicated server cooling."
+    ],
+    "data_source": "synthetic",
+    "design_status": "conceptual"
+}

@@ -1,0 +1,41 @@
+{
+    "floor_id": "F01",
+    "department": "Reception & Administration",
+    "strategy_id": "A",
+    "strategy": "Capacity First",
+    "gross_area_m2": 660,
+    "occupancy_pct": 73.33,
+    "occupancy_basis": "95th-percentile historical demand",
+    "historical_data_available": true,
+    "space_per_person_assumption": 10,
+    "circulation_pct": 20,
+    "growth_pct": 20,
+    "common_demand": 25,
+    "planned_seats": 27,
+    "planning_score": 80.53,
+    "criterion_scores": {
+        "Capacity": 100,
+        "Circulation": 66.66666666666666,
+        "Compactness": 59.09090909090908,
+        "Flexibility": 80.3030303030303
+    },
+    "optimization": {
+        "occupants": 22,
+        "future_demand": 27,
+        "circulation_area": 132.0,
+        "service_area": 99.0,
+        "available_area": 429.0,
+        "required_area": 270,
+        "allocated_area": 270,
+        "flexible_area": 159.0,
+        "shortfall": 0,
+        "planning_capacity": 42
+    },
+    "recommendations": [
+        "Review peak-hour circulation and available seating.",
+        "Separate visitor and staff movement.",
+        "Provide accessible waiting areas."
+    ],
+    "data_source": "synthetic",
+    "design_status": "conceptual"
+}

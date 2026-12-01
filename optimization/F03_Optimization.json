@@ -1,0 +1,28 @@
+{
+    "floor_id": "F03",
+    "department": "Engineering Workspace",
+    "gross_area_m2": 660,
+    "occupancy_pct": 4.24,
+    "space_per_person_assumption": 8,
+    "circulation_pct": 25,
+    "growth_pct": 10,
+    "optimization": {
+        "occupants": 2,
+        "future_demand": 3,
+        "circulation_area": 165.0,
+        "service_area": 99.0,
+        "available_area": 396.0,
+        "required_area": 24,
+        "allocated_area": 24,
+        "flexible_area": 372.0,
+        "shortfall": 0,
+        "planning_capacity": 49
+    },
+    "recommendations": [
+        "Consider flexible reuse of underutilized activity areas.",
+        "Use flexible workstation clusters.",
+        "Provide collaboration and quiet zones."
+    ],
+    "data_source": "synthetic",
+    "design_status": "conceptual"
+}

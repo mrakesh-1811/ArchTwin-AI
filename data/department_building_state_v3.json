@@ -1,0 +1,140 @@
+{
+    "project": "ArchTwin AI",
+    "version": "3.0",
+    "data_source": "synthetic",
+    "generated_at": "2026-11-29T14:01:35.425375+05:30",
+    "simulation_timestamp": "2026-06-29 23:30:00",
+    "prediction_interval_minutes": 15,
+    "building": {
+        "total_floors": 5,
+        "total_capacity": 143,
+        "predicted_total_occupants": 9,
+        "average_occupancy_pct": 6.29,
+        "predicted_total_energy_kwh": 7.6027,
+        "low_occupancy_floors": 5,
+        "medium_occupancy_floors": 0,
+        "high_occupancy_floors": 0
+    },
+    "floors": [
+        {
+            "floor_id": "F01",
+            "floor_number": 1,
+            "department": "Reception & Administration",
+            "capacity": 30,
+            "current_occupancy_pct": 0.0,
+            "occupancy_pct": 2.26,
+            "predicted_occupancy_pct": 2.26,
+            "predicted_occupants": 1,
+            "predicted_energy_kwh": 0.9249,
+            "temperature_c": 22.78,
+            "humidity_pct": 42.4,
+            "co2_ppm": 499.52,
+            "hvac_load_pct": 16.02,
+            "occupancy_status": "LOW",
+            "heatmap_color": "#22c55e",
+            "sensor_timestamp": "2026-06-29 23:30:00",
+            "prediction_timestamp": "2026-06-29 23:45:00",
+            "recommendations": [
+                "Consider reducing lighting in unused zones.",
+                "Review HVAC demand while maintaining required ventilation.",
+                "Monitor reception waiting areas and visitor circulation."
+            ]
+        },
+        {
+            "floor_id": "F02",
+            "floor_number": 2,
+            "department": "Cafeteria & Recreation",
+            "capacity": 45,
+            "current_occupancy_pct": 0.0,
+            "occupancy_pct": 2.26,
+            "predicted_occupancy_pct": 2.26,
+            "predicted_occupants": 1,
+            "predicted_energy_kwh": 1.3828,
+            "temperature_c": 23.66,
+            "humidity_pct": 47.3,
+            "co2_ppm": 451.11,
+            "hvac_load_pct": 12.31,
+            "occupancy_status": "LOW",
+            "heatmap_color": "#22c55e",
+            "sensor_timestamp": "2026-06-29 23:30:00",
+            "prediction_timestamp": "2026-06-29 23:45:00",
+            "recommendations": [
+                "Consider reducing lighting in unused zones.",
+                "Review HVAC demand while maintaining required ventilation.",
+                "Review cafeteria seating and peak-hour queue management."
+            ]
+        },
+        {
+            "floor_id": "F03",
+            "floor_number": 3,
+            "department": "Engineering Workspace",
+            "capacity": 30,
+            "current_occupancy_pct": 3.33,
+            "occupancy_pct": 4.24,
+            "predicted_occupancy_pct": 4.24,
+            "predicted_occupants": 1,
+            "predicted_energy_kwh": 1.281,
+            "temperature_c": 22.79,
+            "humidity_pct": 46.01,
+            "co2_ppm": 478.2,
+            "hvac_load_pct": 13.04,
+            "occupancy_status": "LOW",
+            "heatmap_color": "#22c55e",
+            "sensor_timestamp": "2026-06-29 23:30:00",
+            "prediction_timestamp": "2026-06-29 23:45:00",
+            "recommendations": [
+                "Consider reducing lighting in unused zones.",
+                "Review HVAC demand while maintaining required ventilation.",
+                "Optimize workstation allocation and collaboration spaces."
+            ]
+        },
+        {
+            "floor_id": "F04",
+            "floor_number": 4,
+            "department": "AI & Robotics Laboratory",
+            "capacity": 20,
+            "current_occupancy_pct": 30.0,
+            "occupancy_pct": 27.76,
+            "predicted_occupancy_pct": 27.76,
+            "predicted_occupants": 6,
+            "predicted_energy_kwh": 3.0529,
+            "temperature_c": 23.61,
+            "humidity_pct": 56.49,
+            "co2_ppm": 680.92,
+            "hvac_load_pct": 25.93,
+            "occupancy_status": "LOW",
+            "heatmap_color": "#22c55e",
+            "sensor_timestamp": "2026-06-29 23:30:00",
+            "prediction_timestamp": "2026-06-29 23:45:00",
+            "recommendations": [
+                "Consider reducing lighting in unused zones.",
+                "Review HVAC demand while maintaining required ventilation.",
+                "Monitor server cooling and robotics equipment heat loads."
+            ]
+        },
+        {
+            "floor_id": "F05",
+            "floor_number": 5,
+            "department": "Executive Offices",
+            "capacity": 18,
+            "current_occupancy_pct": 0.0,
+            "occupancy_pct": 2.22,
+            "predicted_occupancy_pct": 2.22,
+            "predicted_occupants": 0,
+            "predicted_energy_kwh": 0.9611,
+            "temperature_c": 22.69,
+            "humidity_pct": 46.19,
+            "co2_ppm": 400.0,
+            "hvac_load_pct": 14.84,
+            "occupancy_status": "LOW",
+            "heatmap_color": "#22c55e",
+            "sensor_timestamp": "2026-06-29 23:30:00",
+            "prediction_timestamp": "2026-06-29 23:45:00",
+            "recommendations": [
+                "Consider reducing lighting in unused zones.",
+                "Review HVAC demand while maintaining required ventilation.",
+                "Review meeting room utilization and executive office scheduling."
+            ]
+        }
+    ]
+}

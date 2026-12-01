@@ -1,0 +1,53 @@
+{
+    "features": [
+        "floor_id",
+        "capacity",
+        "hour",
+        "hour_sin",
+        "hour_cos",
+        "day_sin",
+        "day_cos",
+        "day_of_week",
+        "is_weekend",
+        "occupancy_pct",
+        "temperature_c",
+        "outdoor_temperature_c",
+        "humidity_pct",
+        "co2_ppm",
+        "hvac_load_pct",
+        "lighting_kw",
+        "equipment_kw",
+        "hvac_kw",
+        "power_kw",
+        "energy_kwh"
+    ],
+    "categorical_features": [
+        "floor_id"
+    ],
+    "numerical_features": [
+        "capacity",
+        "hour",
+        "hour_sin",
+        "hour_cos",
+        "day_sin",
+        "day_cos",
+        "day_of_week",
+        "is_weekend",
+        "occupancy_pct",
+        "temperature_c",
+        "outdoor_temperature_c",
+        "humidity_pct",
+        "co2_ppm",
+        "hvac_load_pct",
+        "lighting_kw",
+        "equipment_kw",
+        "hvac_kw",
+        "power_kw",
+        "energy_kwh"
+    ],
+    "targets": [
+        "target_occupancy_15min",
+        "target_energy_15min"
+    ],
+    "prediction_interval_minutes": 15
+}

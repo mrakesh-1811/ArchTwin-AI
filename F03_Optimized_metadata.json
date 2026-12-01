@@ -1,0 +1,9 @@
+{
+  "floor_id": "F03",
+  "report_sha256": "0ecb50f9203f7583e153c543afda4425d9e6edb6d15024cfbd52ae76c7030ca6",
+  "generated_seats": 3,
+  "future_demand": 3,
+  "actual_activity_area": 24.0,
+  "actual_flexible_area": 372.0,
+  "glb_sha256": "80a567c1a9539d8ff5a77292af36334da95b5d70dc8f6bce01ffc5f6436cd514"
+}

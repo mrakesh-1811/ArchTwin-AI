@@ -1,0 +1,40 @@
+{
+    "model": "RandomForestClassifier",
+    "data_source": "synthetic",
+    "decision_threshold": 0.5000000000000001,
+    "validation_f1": 1.0,
+    "average_precision": 1.0,
+    "classification_report": {
+        "Normal": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6753.0
+        },
+        "Fault": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 159.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6912.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6912.0
+        }
+    },
+    "confusion_matrix": {
+        "true_negative": 6753,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_positive": 159
+    }
+}

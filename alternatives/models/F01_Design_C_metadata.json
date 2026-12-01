@@ -1,0 +1,10 @@
+{
+  "floor_id": "F01",
+  "strategy_id": "C",
+  "report_sha256": "14641b7ea596885733b61bef0d9fc6bc40cea217534d5f970746e380380a2bae",
+  "glb_sha256": "79dd42bdef95079cefcc278e6f99bb57b13f19bf69f1e23eed8068d84a3ab360",
+  "generated_seats": 24,
+  "future_demand": 25,
+  "actual_activity_area": 240.0,
+  "actual_flexible_area": 123.0
+}

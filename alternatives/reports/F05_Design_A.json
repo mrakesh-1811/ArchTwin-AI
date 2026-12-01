@@ -1,0 +1,41 @@
+{
+    "floor_id": "F05",
+    "department": "Executive Offices",
+    "strategy_id": "A",
+    "strategy": "Capacity First",
+    "gross_area_m2": 660,
+    "occupancy_pct": 77.78,
+    "occupancy_basis": "95th-percentile historical demand",
+    "historical_data_available": true,
+    "space_per_person_assumption": 12,
+    "circulation_pct": 20,
+    "growth_pct": 20,
+    "common_demand": 17,
+    "planned_seats": 18,
+    "planning_score": 85.12,
+    "criterion_scores": {
+        "Capacity": 100,
+        "Circulation": 66.66666666666666,
+        "Compactness": 67.27272727272727,
+        "Flexibility": 100
+    },
+    "optimization": {
+        "occupants": 15,
+        "future_demand": 18,
+        "circulation_area": 132.0,
+        "service_area": 99.0,
+        "available_area": 429.0,
+        "required_area": 216,
+        "allocated_area": 216,
+        "flexible_area": 213.0,
+        "shortfall": 0,
+        "planning_capacity": 35
+    },
+    "recommendations": [
+        "Review peak-hour circulation and available seating.",
+        "Provide flexible meeting spaces.",
+        "Review acoustic privacy."
+    ],
+    "data_source": "synthetic",
+    "design_status": "conceptual"
+}

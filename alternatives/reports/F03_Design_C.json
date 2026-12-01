@@ -1,0 +1,41 @@
+{
+    "floor_id": "F03",
+    "department": "Engineering Workspace",
+    "strategy_id": "C",
+    "strategy": "Balanced Architecture",
+    "gross_area_m2": 660,
+    "occupancy_pct": 83.33,
+    "occupancy_basis": "95th-percentile historical demand",
+    "historical_data_available": true,
+    "space_per_person_assumption": 8,
+    "circulation_pct": 30,
+    "growth_pct": 10,
+    "common_demand": 28,
+    "planned_seats": 28,
+    "planning_score": 88.74,
+    "criterion_scores": {
+        "Capacity": 100,
+        "Circulation": 100,
+        "Compactness": 66.06060606060606,
+        "Flexibility": 70.2020202020202
+    },
+    "optimization": {
+        "occupants": 25,
+        "future_demand": 28,
+        "circulation_area": 198.0,
+        "service_area": 99.0,
+        "available_area": 363.0,
+        "required_area": 224,
+        "allocated_area": 224,
+        "flexible_area": 139.0,
+        "shortfall": 0,
+        "planning_capacity": 45
+    },
+    "recommendations": [
+        "Review peak-hour circulation and available seating.",
+        "Use flexible workstation clusters.",
+        "Provide collaboration and quiet zones."
+    ],
+    "data_source": "synthetic",
+    "design_status": "conceptual"
+}

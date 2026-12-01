@@ -1,0 +1,911 @@
+{
+    "project": "ArchTwin AI",
+    "version": "3.9.1",
+    "tested_at": "2026-12-01T10:38:17.464816",
+    "total_tests": 180,
+    "passed": 180,
+    "failed": 0,
+    "pass_rate": 100.0,
+    "results": [
+        {
+            "test": "File exists: app.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Python syntax: app.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "File exists: floor_optimizer.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Python syntax: floor_optimizer.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "File exists: design_alternatives.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Python syntax: design_alternatives.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "File exists: design_studio.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Python syntax: design_studio.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "File exists: generate_all_floors.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Python syntax: generate_all_floors.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "File exists: generate_alternative_models.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Python syntax: generate_alternative_models.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "File exists: generate_alternative_reports.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Python syntax: generate_alternative_reports.py",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Original floor: F01",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Original GLB header: F01",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Original floor: F02",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Original GLB header: F02",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Original floor: F03",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Original GLB header: F03",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Original floor: F04",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Original GLB header: F04",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Original floor: F05",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Original GLB header: F05",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "ML asset: data/department_sensor_data_v3.csv",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "ML asset: data/department_building_state_v3.json",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "ML asset: models/department_occupancy_v3.pkl",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "ML asset: models/department_energy_v3.pkl",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "ML asset: models/department_features_v3.json",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "ML asset: models/department_metrics_v3.json",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_A: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_A: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_A: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_A: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_A: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_A: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_A: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_A: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F01_Design_A: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_A: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_B: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_B: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_B: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_B: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_B: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_B: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_B: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_B: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F01_Design_B: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_B: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_C: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_C: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_C: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_C: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_C: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_C: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_C: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_C: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F01_Design_C: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F01_Design_C: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_A: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_A: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_A: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_A: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_A: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_A: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_A: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_A: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F02_Design_A: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_A: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_B: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_B: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_B: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_B: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_B: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_B: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_B: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_B: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F02_Design_B: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_B: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_C: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_C: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_C: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_C: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_C: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_C: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_C: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_C: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F02_Design_C: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F02_Design_C: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_A: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_A: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_A: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_A: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_A: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_A: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_A: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_A: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F03_Design_A: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_A: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_B: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_B: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_B: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_B: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_B: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_B: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_B: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_B: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F03_Design_B: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_B: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_C: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_C: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_C: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_C: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_C: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_C: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_C: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_C: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F03_Design_C: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F03_Design_C: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_A: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_A: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_A: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_A: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_A: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_A: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_A: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_A: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F04_Design_A: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_A: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_B: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_B: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_B: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_B: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_B: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_B: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_B: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_B: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F04_Design_B: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_B: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_C: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_C: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_C: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_C: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_C: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_C: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_C: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_C: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F04_Design_C: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F04_Design_C: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_A: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_A: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_A: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_A: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_A: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_A: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_A: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_A: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F05_Design_A: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_A: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_B: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_B: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_B: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_B: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_B: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_B: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_B: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_B: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F05_Design_B: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_B: valid planning score",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_C: required files",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_C: GLB header",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_C: report identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_C: metadata identity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_C: report integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_C: model integrity",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_C: nonnegative areas",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_C: total floor area",
+            "status": "PASS",
+            "details": "Calculated area: 660.000 m2"
+        },
+        {
+            "test": "F05_Design_C: valid seating counts",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "F05_Design_C: valid planning score",
+            "status": "PASS",
+            "details": ""
+        }
+    ]
+}

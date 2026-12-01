@@ -1,0 +1,41 @@
+{
+    "floor_id": "F05",
+    "department": "Executive Offices",
+    "strategy_id": "B",
+    "strategy": "Energy Conscious",
+    "gross_area_m2": 660,
+    "occupancy_pct": 77.78,
+    "occupancy_basis": "95th-percentile historical demand",
+    "historical_data_available": true,
+    "space_per_person_assumption": 12,
+    "circulation_pct": 25,
+    "growth_pct": 5,
+    "common_demand": 17,
+    "planned_seats": 16,
+    "planning_score": 87.66,
+    "criterion_scores": {
+        "Capacity": 94.11764705882352,
+        "Circulation": 83.33333333333334,
+        "Compactness": 70.9090909090909,
+        "Flexibility": 100
+    },
+    "optimization": {
+        "occupants": 15,
+        "future_demand": 16,
+        "circulation_area": 165.0,
+        "service_area": 99.0,
+        "available_area": 396.0,
+        "required_area": 192,
+        "allocated_area": 192,
+        "flexible_area": 204.0,
+        "shortfall": 0,
+        "planning_capacity": 33
+    },
+    "recommendations": [
+        "Review peak-hour circulation and available seating.",
+        "Provide flexible meeting spaces.",
+        "Review acoustic privacy."
+    ],
+    "data_source": "synthetic",
+    "design_status": "conceptual"
+}

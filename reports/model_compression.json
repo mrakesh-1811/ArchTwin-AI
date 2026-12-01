@@ -1,0 +1,21 @@
+{
+  "project": "ArchTwin AI",
+  "version": "4.0",
+  "compression": "joblib-zlib-level-3",
+  "models": [
+    {
+      "model": "department_energy_v3.pkl",
+      "status": "failed",
+      "error": "ufunc 'isnan' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''"
+    },
+    {
+      "model": "department_occupancy_v3.pkl",
+      "status": "failed",
+      "error": "ufunc 'isnan' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''"
+    }
+  ],
+  "original_total_mib": 0,
+  "final_total_mib": 0,
+  "total_reduction_pct": 0,
+  "verification": "Exact prediction comparison on 100 generated input samples"
+}

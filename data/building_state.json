@@ -1,0 +1,107 @@
+{
+    "project": "ArchTwin AI",
+    "version": "1.0",
+    "data_source": "synthetic",
+    "mode": "historical_prediction_replay",
+    "timestamp": "2026-03-31T15:45:00",
+    "forecast_minutes": 15,
+    "forecast_timestamp": "2026-03-31T16:00:00",
+    "building": {
+        "total_floors": 5,
+        "occupancy_capacity": 120,
+        "predicted_total_occupancy": 93.58,
+        "average_occupancy_pct": 77.98,
+        "predicted_total_energy_kwh": 16.833,
+        "hvac_units": 4,
+        "active_alerts": 1
+    },
+    "floors": [
+        {
+            "floor_id": "F01",
+            "floor_number": 1,
+            "predicted_occupancy": 16.75,
+            "occupancy_pct": 69.81,
+            "predicted_energy_kwh": 3.159,
+            "status": "MODERATE",
+            "color": "#F59E0B"
+        },
+        {
+            "floor_id": "F02",
+            "floor_number": 2,
+            "predicted_occupancy": 17.95,
+            "occupancy_pct": 74.81,
+            "predicted_energy_kwh": 3.262,
+            "status": "MODERATE",
+            "color": "#F59E0B"
+        },
+        {
+            "floor_id": "F03",
+            "floor_number": 3,
+            "predicted_occupancy": 18.92,
+            "occupancy_pct": 78.83,
+            "predicted_energy_kwh": 3.371,
+            "status": "HIGH",
+            "color": "#EF4444"
+        },
+        {
+            "floor_id": "F04",
+            "floor_number": 4,
+            "predicted_occupancy": 19.25,
+            "occupancy_pct": 80.23,
+            "predicted_energy_kwh": 3.477,
+            "status": "HIGH",
+            "color": "#EF4444"
+        },
+        {
+            "floor_id": "F05",
+            "floor_number": 5,
+            "predicted_occupancy": 20.71,
+            "occupancy_pct": 86.29,
+            "predicted_energy_kwh": 3.564,
+            "status": "HIGH",
+            "color": "#EF4444"
+        }
+    ],
+    "hvac": [
+        {
+            "unit_id": "HVAC_01",
+            "temperature_c": 64.04,
+            "vibration_mm_s": 2.699,
+            "load_pct": 78.84,
+            "fault_probability": 0.9998,
+            "predicted_fault": 1,
+            "status": "INSPECTION REQUIRED",
+            "color": "#EF4444"
+        },
+        {
+            "unit_id": "HVAC_02",
+            "temperature_c": 60.2,
+            "vibration_mm_s": 2.479,
+            "load_pct": 69.73,
+            "fault_probability": 0.0,
+            "predicted_fault": 0,
+            "status": "NORMAL",
+            "color": "#22C55E"
+        },
+        {
+            "unit_id": "HVAC_03",
+            "temperature_c": 58.02,
+            "vibration_mm_s": 2.491,
+            "load_pct": 70.89,
+            "fault_probability": 0.0,
+            "predicted_fault": 0,
+            "status": "NORMAL",
+            "color": "#22C55E"
+        },
+        {
+            "unit_id": "HVAC_04",
+            "temperature_c": 60.82,
+            "vibration_mm_s": 2.623,
+            "load_pct": 68.16,
+            "fault_probability": 0.0,
+            "predicted_fault": 0,
+            "status": "NORMAL",
+            "color": "#22C55E"
+        }
+    ]
+}

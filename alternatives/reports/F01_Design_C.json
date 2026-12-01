@@ -1,0 +1,41 @@
+{
+    "floor_id": "F01",
+    "department": "Reception & Administration",
+    "strategy_id": "C",
+    "strategy": "Balanced Architecture",
+    "gross_area_m2": 660,
+    "occupancy_pct": 73.33,
+    "occupancy_basis": "95th-percentile historical demand",
+    "historical_data_available": true,
+    "space_per_person_assumption": 10,
+    "circulation_pct": 30,
+    "growth_pct": 10,
+    "common_demand": 25,
+    "planned_seats": 25,
+    "planning_score": 85.98,
+    "criterion_scores": {
+        "Capacity": 100,
+        "Circulation": 100,
+        "Compactness": 62.121212121212125,
+        "Flexibility": 57.07070707070707
+    },
+    "optimization": {
+        "occupants": 22,
+        "future_demand": 25,
+        "circulation_area": 198.0,
+        "service_area": 99.0,
+        "available_area": 363.0,
+        "required_area": 250,
+        "allocated_area": 250,
+        "flexible_area": 113.0,
+        "shortfall": 0,
+        "planning_capacity": 36
+    },
+    "recommendations": [
+        "Review peak-hour circulation and available seating.",
+        "Separate visitor and staff movement.",
+        "Provide accessible waiting areas."
+    ],
+    "data_source": "synthetic",
+    "design_status": "conceptual"
+}

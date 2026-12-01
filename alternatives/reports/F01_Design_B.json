@@ -1,0 +1,41 @@
+{
+    "floor_id": "F01",
+    "department": "Reception & Administration",
+    "strategy_id": "B",
+    "strategy": "Energy Conscious",
+    "gross_area_m2": 660,
+    "occupancy_pct": 73.33,
+    "occupancy_basis": "95th-percentile historical demand",
+    "historical_data_available": true,
+    "space_per_person_assumption": 10,
+    "circulation_pct": 25,
+    "growth_pct": 5,
+    "common_demand": 25,
+    "planned_seats": 24,
+    "planning_score": 83.78,
+    "criterion_scores": {
+        "Capacity": 96.0,
+        "Circulation": 83.33333333333334,
+        "Compactness": 63.63636363636363,
+        "Flexibility": 78.78787878787878
+    },
+    "optimization": {
+        "occupants": 22,
+        "future_demand": 24,
+        "circulation_area": 165.0,
+        "service_area": 99.0,
+        "available_area": 396.0,
+        "required_area": 240,
+        "allocated_area": 240,
+        "flexible_area": 156.0,
+        "shortfall": 0,
+        "planning_capacity": 39
+    },
+    "recommendations": [
+        "Review peak-hour circulation and available seating.",
+        "Separate visitor and staff movement.",
+        "Provide accessible waiting areas."
+    ],
+    "data_source": "synthetic",
+    "design_status": "conceptual"
+}

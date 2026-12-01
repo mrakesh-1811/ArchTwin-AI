@@ -1,0 +1,14 @@
+[
+    "floor_number",
+    "hour_sin",
+    "hour_cos",
+    "day_of_week",
+    "is_weekend",
+    "occupancy_count",
+    "temperature_c",
+    "outdoor_temperature_c",
+    "humidity_pct",
+    "co2_ppm",
+    "hvac_load_pct",
+    "energy_kwh"
+]

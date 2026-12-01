@@ -1,0 +1,42 @@
+{
+    "floor_id": "F04",
+    "department": "AI & Robotics Laboratory",
+    "strategy_id": "C",
+    "strategy": "Balanced Architecture",
+    "gross_area_m2": 660,
+    "occupancy_pct": 85.0,
+    "occupancy_basis": "95th-percentile historical demand",
+    "historical_data_available": true,
+    "space_per_person_assumption": 14,
+    "circulation_pct": 30,
+    "growth_pct": 10,
+    "common_demand": 19,
+    "planned_seats": 19,
+    "planning_score": 84.29,
+    "criterion_scores": {
+        "Capacity": 100,
+        "Circulation": 100,
+        "Compactness": 59.696969696969695,
+        "Flexibility": 48.98989898989899
+    },
+    "optimization": {
+        "occupants": 17,
+        "future_demand": 19,
+        "circulation_area": 198.0,
+        "service_area": 99.0,
+        "available_area": 363.0,
+        "required_area": 266,
+        "allocated_area": 266,
+        "flexible_area": 97.0,
+        "shortfall": 0,
+        "planning_capacity": 25
+    },
+    "recommendations": [
+        "Review peak-hour circulation and available seating.",
+        "Separate robotics equipment zones.",
+        "Verify equipment safety clearances.",
+        "Review dedicated server cooling."
+    ],
+    "data_source": "synthetic",
+    "design_status": "conceptual"
+}

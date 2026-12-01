@@ -1,0 +1,41 @@
+{
+    "floor_id": "F02",
+    "department": "Cafeteria & Recreation",
+    "strategy_id": "A",
+    "strategy": "Capacity First",
+    "gross_area_m2": 660,
+    "occupancy_pct": 75.56,
+    "occupancy_basis": "95th-percentile historical demand",
+    "historical_data_available": true,
+    "space_per_person_assumption": 4,
+    "circulation_pct": 20,
+    "growth_pct": 20,
+    "common_demand": 39,
+    "planned_seats": 42,
+    "planning_score": 86.58,
+    "criterion_scores": {
+        "Capacity": 100,
+        "Circulation": 66.66666666666666,
+        "Compactness": 74.54545454545455,
+        "Flexibility": 100
+    },
+    "optimization": {
+        "occupants": 35,
+        "future_demand": 42,
+        "circulation_area": 132.0,
+        "service_area": 99.0,
+        "available_area": 429.0,
+        "required_area": 168,
+        "allocated_area": 168,
+        "flexible_area": 261.0,
+        "shortfall": 0,
+        "planning_capacity": 107
+    },
+    "recommendations": [
+        "Review peak-hour circulation and available seating.",
+        "Use modular dining furniture.",
+        "Separate food queues from seating."
+    ],
+    "data_source": "synthetic",
+    "design_status": "conceptual"
+}

@@ -1,0 +1,62 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Blender backups
+*.blend1
+*.blend2
+*.blend@
+
+# Python development backups
+*backup*.py
+heatmap_before_v3.py
+*.backup.toml
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local dependencies
+requirements-local.txt
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Original ML model backups
+model_backups/

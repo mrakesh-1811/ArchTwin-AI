@@ -1,0 +1,7 @@
+[
+    "load_pct",
+    "temperature_c",
+    "vibration_mm_s",
+    "current_a",
+    "efficiency_pct"
+]
