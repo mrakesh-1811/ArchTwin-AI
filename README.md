@@ -655,3 +655,15 @@ Explore the architectural models, machine learning dashboards, building simulati
 > Educational research prototype using synthetic building data and conceptual architectural designs.
 
 <!-- ARCHTWIN_GALLERY_END -->
+
+<div align="center">
+
+[![Live Demo](https://img.shields.io/badge/LIVE-DEMO-00C853?style=for-the-badge&logo=streamlit&logoColor=white)](YOUR_STREAMLIT_URL)
+
+[![GitHub](https://img.shields.io/badge/SOURCE-CODE-181717?style=for-the-badge&logo=github)](https://github.com/mrakesh-1811/ArchTwin-AI)
+
+![Version](https://img.shields.io/badge/VERSION-4.0-22D3EE?style=for-the-badge)
+![Validation](https://img.shields.io/badge/VALIDATION-180%2F180-success?style=for-the-badge)
+![Domain](https://img.shields.io/badge/DOMAIN-AI%20%C3%97%20ARCHITECTURE-8B5CF6?style=for-the-badge)
+
+</div>
