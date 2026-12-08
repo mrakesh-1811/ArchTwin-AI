@@ -160,6 +160,51 @@ for floor in FLOORS:
             valid_glb(path)
         )
 
+        try:
+            with path.open("rb") as model_file:
+                model_file.seek(12)
+                length, kind = struct.unpack("<I4s", model_file.read(8))
+                if (
+                    kind != b"JSON"
+                    or length == 0
+                    or length % 4 != 0
+                    or length > path.stat().st_size - 20
+                ):
+                    raise ValueError("Invalid first GLB JSON chunk")
+                model = json.loads(model_file.read(length).decode("utf-8"))
+
+            if not isinstance(model, dict):
+                raise ValueError("Expected a glTF JSON object")
+
+            scenes = model.get("scenes", [])
+            scene_index = model.get("scene", 0)
+            if (
+                not isinstance(scenes, list)
+                or type(scene_index) is not int
+                or not 0 <= scene_index < len(scenes)
+                or not isinstance(scenes[scene_index], dict)
+            ):
+                raise ValueError("Missing or invalid default scene")
+
+            roots = scenes[scene_index].get("nodes")
+            nodes = model.get("nodes")
+            if (
+                not isinstance(roots, list)
+                or not roots
+                or not isinstance(nodes, list)
+                or any(type(index) is not int or not 0 <= index < len(nodes)
+                       for index in roots)
+            ):
+                raise ValueError("Floor scene has no valid root nodes")
+
+            meshes = model.get("meshes")
+            if not isinstance(meshes, list) or not meshes:
+                raise ValueError("Floor model contains no meshes")
+        except (OSError, ValueError, struct.error) as error:
+            check(f"Original GLB scene: {floor}", False, error)
+        else:
+            check(f"Original GLB scene: {floor}", True)
+
 
 # ==========================================
 # 3. MACHINE LEARNING FILES
