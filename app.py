@@ -745,7 +745,13 @@ elif page == "Floor Explorer":
 
     from floor_inspection import floor_inspection
 
-    floor_inspection()
+    from occupancy_replay_ui import occupancy_replay
+
+    viewer, replay = st.tabs(["3D Floor Explorer", "V5 Occupancy Replay"])
+    with viewer:
+        floor_inspection()
+    with replay:
+        occupancy_replay()
 
 
 # ==========================================
